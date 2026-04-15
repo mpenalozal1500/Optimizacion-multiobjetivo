@@ -4,7 +4,7 @@
 % Desarrollado por Marco Penaloza
 % Fecha: 09 de abril de 2026
 
-clear % Limpiar variables
+clear % Limpiar
 clc % Limpiar ventana de comandos
 
 %% Configuraciones del problema
